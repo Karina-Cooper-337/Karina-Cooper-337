@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hello there, I'm Karina-Cooper-337 🌱
 
-<!--
-**Karina-Cooper-337/Karina-Cooper-337** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer · Refactoring my side projects
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Native Polish, conversational Dutch
+- ⚡ Enjoys drums and space
+- 🌱 Learning Catalan and Lithuanian
+- 🎯 Interested in testing and self-hosting
+- 📍 Based in Quebec City Canada
+- Python & SQL
+- OCaml
+- JavaScript & Node.js
+- SQL & PostgreSQL
+- Go
+- Python & PyTorch
+- SQL
+- Never far from CTFs
+- Happiest with a coffee and a blank page
